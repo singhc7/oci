@@ -1,3 +1,8 @@
+# !! NOTE !!
+
+The development of this repo has stopped. The dotfiles here have been merged and moved to [dotnix](https://github.com/singhc7/dotnix/)
+repository.
+
 # OCI Dotfiles
 
 Configuration for a headless **Ubuntu** instance running on Oracle Cloud
